@@ -86,6 +86,7 @@ http://github.com/stuttter/wp-term-authors/
 == Changelog ==
 
 = 2.0.0 =
+* Declare compatibility with WordPress 7.2.
 * Update base class
 
 = 0.2.0 =
